@@ -3,9 +3,9 @@ const flagEn = document.querySelector('.flag-en');
 const flagEs = document.querySelector('.flag-es');
 
 const descriptionSection = document.querySelector('.description-text');
-const descriptionPt = `Renato Lopes trabalha com Web Design, criando interfaces, websites e aplicações digitais. Experiência com Figma, HTML, CSS, JavaScript, React, WordPress, Drupal e Adobe AEM. `;
-const descriptionEn = `Renato Lopes works with Web Design, Front-End Development, and UI Design, creating interfaces, websites, and digital applications. Experienced with Figma, HTML, CSS, JavaScript, React, WordPress, Drupal, Adobe AEM.`;
-const descriptionEs = `Renato Lopes trabaja en Diseño Web, Front-End y Diseño de Interfaces (UI), creando interfaces, sitios web y aplicaciones digitales. Cuenta con experiencia en Figma, HTML, CSS, JavaScript, React, WordPress, Drupal, Adobe AEM.`;
+const descriptionPt = `Olá! Meu nome é <strong>Renato Lopes</strong>, tenho experiência em gestão de conteúdo web por CMS, desenvolvimento front-end e UX/UI. Atuo na criação e evolução de websites, portais corporativos e aplicações web.`;
+const descriptionEn = `Hello! My name is <strong>Renato Lopes</strong>. I have experience in web content management through CMS platforms, front-end development, and UX/UI. I work on the creation and evolution of websites, corporate portals, and web applications.`;
+const descriptionEs = `¡Hola! Mi nombre es <strong>Renato Lopes</strong>. Tengo experiencia en gestión de contenido web mediante CMS, desarrollo front-end y UX/UI. Me dedico a la creación y evolución de sitios web, portales corporativos y aplicaciones web.`;
 
 const LangContact = document.querySelector('.language-contact');
 const LangContactPt = `Contato`;
