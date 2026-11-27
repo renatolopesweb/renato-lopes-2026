@@ -3,7 +3,7 @@ const flagEn = document.querySelector('.flag-en');
 const flagEs = document.querySelector('.flag-es');
 
 const descriptionSection = document.querySelector('.description-text');
-const descriptionPt = `Olá! Meu nome é <strong>Renato Lopes</strong>, profissional da Web especialista em plataformas CMS, desenvolvimento Front-End e Design (UX/UI).<br> Atuo na Criação de Websites, Portais Corporativos e Aplicações Web.`;
+const descriptionPt = `Olá! Meu nome é <strong>Renato Lopes</strong>, profissional da Web especialista em plataformas de CMS, desenvolvimento Front-End e Design (UX/UI). Atuo na Criação de Websites, Portais Corporativos e Aplicações Web.`;
 const descriptionEn = `Hello! My name is <strong>Renato Lopes</strong>, a Web professional specializing in CMS platforms, Front-End development, and Design (UX/UI). I work on the Creation of Websites, Corporate Portals, and Web Applications.`;
 const descriptionEs = `¡Hola! Mi nombre es <strong>Renato Lopes</strong>, profesional de la Web especializado en plataformas CMS, desarrollo Front-End y Diseño (UX/UI). Trabajo en la Creación de Sitios Web, Portales Corporativos y Aplicaciones Web.`;
 
