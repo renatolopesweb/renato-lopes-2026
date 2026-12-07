@@ -17,7 +17,7 @@
 }
 }
 .container {
-    background-image: linear-gradient(to bottom, var(--color-gray), var(--color-white));
+    background-image: linear-gradient(to bottom, var(--color-gray), #fff);
     display: grid;
     height: 100vh;
 }
