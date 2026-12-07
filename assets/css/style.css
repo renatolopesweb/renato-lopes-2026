@@ -30,7 +30,7 @@ body {
 }
 .btn{
     border-radius: 500px;
-    padding: .5rem 1rem;
+    padding: .4rem 1rem;
 }
 .btn-primary{
     background-color: var(--color-primary);
